@@ -187,6 +187,7 @@ button
     padding:10px 12px;
     border-radius:14px;
     margin:8px 0;
+    white-space:pre-wrap;
 }
 
 .me { margin-left:auto; background:rgba(0,220,255,.12); }
@@ -351,3 +352,48 @@ svg #eyeRight {
     100% { transform: scaleY(1); }
 }
 
+/* === Уроки англійської === */
+[hidden] { display: none !important; }
+.lessons { min-width: 0; }
+.lessons > .select { width: 100%; }
+.select option, .select optgroup { color: #111; }
+.lessonBody h2 { margin: 14px 0 4px; font-size: 22px; }
+.formula {
+    padding: 8px 12px;
+    border-radius: 12px;
+    border: 1px dashed var(--border);
+    background: rgba(0,220,255,.10);
+}
+.example {
+    display: flex;
+    gap: 10px;
+    align-items: center;
+    justify-content: space-between;
+    padding: 10px 12px;
+    margin: 8px 0;
+    border-radius: 14px;
+    background: rgba(140,80,255,.12);
+}
+.example .en { font-size: 18px; font-weight: 700; }
+.example .pron { color: var(--muted); }
+.example button { flex: none; }
+
+/* Мікрофон завжди в окремому ряду */
+.btnRow #btnListen { margin-inline: 40px; }
+
+/* === Покроковий урок === */
+.lessons button.primary { background: linear-gradient(135deg, var(--mic-main), var(--mic-accent)); color: #081018; border: none; }
+.lessonBody > button { margin: 4px 8px 4px 0; }
+.lessonBody button.option { display: block; width: 100%; text-align: left; font-size: 17px; }
+.lessons button:disabled { opacity: .35; cursor: default; }
+.lessons progress { width: 100%; margin-top: 12px; }
+.stepCount { color: var(--muted); font-size: 12px; margin: 4px 0; }
+.task { font-size: 20px; font-weight: 700; }
+.answer { min-height: 44px; font-size: 20px; border-bottom: 2px solid var(--border); margin-bottom: 12px; }
+.bank { display: flex; flex-wrap: wrap; gap: 8px; }
+.feedback { min-height: 22px; font-weight: 600; }
+.stars { font-size: 44px; margin: 8px 0; }
+
+.lessons > .select + .select { margin-top: 8px; }
+.customTopic { display: flex; gap: 8px; margin-top: 8px; }
+.customTopic input { min-width: 0; }
