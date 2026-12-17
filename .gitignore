@@ -5,3 +5,8 @@ __pycache__/
 #Exclude the start script if it contains secrets
 start.sh
 public/audio/*.wav
+
+# Локальні секрети
+.env
+.env.*
+!.env.example
